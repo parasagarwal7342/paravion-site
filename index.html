@@ -3,19 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PARAVION — The world, explained in 60 seconds</title>
-  <meta name="description" content="Daily short explainers on world news, tech, science, India and Fake or Fact. Every fact checked. Read the articles and watch the Shorts.">
+  <title>PARAVION — X & MED</title>
+  <meta name="description" content="PARAVION X: The world explained in 60 seconds. PARAVION MED: Medical education for MBBS students.">
   <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    .major-tabs {
+      display: flex;
+      gap: 8px;
+      margin: 40px 0 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .major-tab {
+      padding: 12px 28px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      background: none;
+      font-size: 1.05rem;
+      color: var(--muted);
+      border-bottom: 3px solid transparent;
+    }
+    .major-tab.active {
+      color: var(--text);
+      border-bottom-color: var(--text);
+    }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    .category-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .category-tab {
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: white;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .category-tab.active {
+      background: var(--text);
+      color: white;
+      border-color: var(--text);
+    }
+  </style>
 </head>
 <body>
   <header class="header">
     <div class="container header-inner">
       <a href="index.html" class="logo">PARAVION</a>
       <nav>
-        <a href="#articles">Articles</a>
-        <a href="https://www.youtube.com/@PARAVION_X" target="_blank">YouTube</a>
+        <a href="https://www.youtube.com/@PARAVION_X" target="_blank">YouTube X</a>
         <a href="https://x.com/PARAVION_X" target="_blank">X</a>
       </nav>
     </div>
@@ -24,60 +65,100 @@
   <section class="hero">
     <div class="container">
       <p class="eyebrow">INDEPENDENT · FACT-CHECKED</p>
-      <h1>The world,<br>explained in 60 seconds.</h1>
-      <p class="hero-sub">Short videos + clear articles. Every fact checked against 2+ sources. No clickbait.</p>
-      <div class="hero-actions">
-        <a href="https://www.youtube.com/@PARAVION_X?sub_confirmation=1" class="btn" target="_blank">Subscribe on YouTube</a>
-        <a href="#articles" class="btn-outline">Read Latest</a>
-      </div>
+      <h1>PARAVION</h1>
+      <p class="hero-sub">Two channels. One standard: every fact checked.</p>
     </div>
   </section>
 
-  <main class="container" id="articles">
-    <div class="section-header">
-      <h2>Latest</h2>
-      <span class="section-label">From the Shorts</span>
+  <main class="container">
+    <div class="major-tabs">
+      <button class="major-tab active" data-tab="x">PARAVION X</button>
+      <button class="major-tab" data-tab="med">PARAVION MED</button>
     </div>
 
-    <div class="featured-grid">
-      <article class="card featured">
-        <div class="video-embed">
-          <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="500 Science Papers Used Random Numbers as Data?" frameborder="0" allowfullscreen></iframe>
-        </div>
-        <div class="card-body">
-          <div class="meta-row">
-            <span class="tag">Fake or Fact</span>
-            <span class="time">Dec 13, 2026</span>
-          </div>
-          <h3>500 Science Papers Used Random Numbers as Data?</h3>
-          <p>Blacklight scanned 1M+ papers and found 500 where “measured” numbers match random-number generators digit-for-digit. One chart was pure NumPy seed 42.</p>
-          <a href="article-seed42.html" class="read-more">Read full article →</a>
-        </div>
-      </article>
+    <!-- PARAVION X -->
+    <div id="x" class="tab-content active">
+      <div class="category-tabs">
+        <button class="category-tab active" data-cat="all">All</button>
+        <button class="category-tab" data-cat="fact">Fake or Fact</button>
+        <button class="category-tab" data-cat="tech">Tech</button>
+        <button class="category-tab" data-cat="gaming">Gaming</button>
+        <button class="category-tab" data-cat="business">Business</button>
+      </div>
 
-      <div class="side-list">
-        <article class="card compact">
+      <div class="featured-grid" id="x-grid">
+        <article class="card featured" data-cat="fact">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="500 Science Papers" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="tag">Fake or Fact</span>
+              <span class="time">Dec 13, 2026</span>
+            </div>
+            <h3>500 Science Papers Used Random Numbers as Data?</h3>
+            <p>Blacklight found 500 papers where measured data matched random generators. Seed 42 explained.</p>
+            <a href="article-seed42.html" class="read-more">Read full article →</a>
+          </div>
+        </article>
+
+        <article class="card compact" data-cat="tech">
           <div class="card-body">
             <span class="tag">Tech</span>
-            <h3>Changi Airport Hacked: What Did Hackers Steal?</h3>
-            <p>Singapore’s Changi Airport faced a cyber attack. What data was actually accessed and what remains confirmed so far.</p>
+            <h3>Changi Airport Hacked: 1.7M Passengers</h3>
+            <p>Passport data of ~1.7 million passengers stolen. What was confirmed and what wasn’t.</p>
             <a href="article-changi.html" class="read-more">Read →</a>
           </div>
         </article>
-        <article class="card compact">
+
+        <article class="card compact" data-cat="gaming">
           <div class="card-body">
             <span class="tag">Gaming</span>
-            <h3>GTA 6 Wins Game of the Year: Did It Sweep?</h3>
-            <p>What GTA 6 actually won at the Game Awards, what it missed, and why the numbers matter.</p>
+            <h3>GTA 6 Wins 8 of 9 at Game Awards</h3>
+            <p>Won GOTY and 7 more. Only missed Best Art Direction.</p>
             <a href="article-gta6.html" class="read-more">Read →</a>
           </div>
         </article>
-        <article class="card compact">
+
+        <article class="card compact" data-cat="business">
           <div class="card-body">
             <span class="tag">Business</span>
-            <h3>Nvidia +31% in ONE Day: ~$1 Trillion Added</h3>
-            <p>What drove Nvidia’s massive single-day jump and how much market value was actually added.</p>
+            <h3>Nvidia +31.5% in One Day</h3>
+            <p>Added ~$950 billion — largest one-day market-value gain ever.</p>
             <a href="article-nvidia.html" class="read-more">Read →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- PARAVION MED -->
+    <div id="med" class="tab-content">
+      <div class="category-tabs">
+        <button class="category-tab active" data-cat="all">All</button>
+        <button class="category-tab" data-cat="neet">NEET / NExT</button>
+        <button class="category-tab" data-cat="mbbs">MBBS Life</button>
+        <button class="category-tab" data-cat="usmle">USMLE / Abroad</button>
+        <button class="category-tab" data-cat="careers">Careers</button>
+      </div>
+
+      <div class="featured-grid" id="med-grid">
+        <article class="card featured" data-cat="neet">
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="tag">NEET / NExT</span>
+              <span class="time">Coming soon</span>
+            </div>
+            <h3>PARAVION MED is launching</h3>
+            <p>Long-form videos for MBBS students: NEET UG/PG, NExT, internship, USMLE, PLAB, study methods, and careers. Articles will appear here as videos are published.</p>
+            <a href="https://www.youtube.com/@PARAVION_X" class="read-more" target="_blank">Follow for updates →</a>
+          </div>
+        </article>
+
+        <article class="card compact" data-cat="mbbs">
+          <div class="card-body">
+            <span class="tag">MBBS Life</span>
+            <h3>More content coming</h3>
+            <p>Series on internship, PG branches, burnout, and research are in production.</p>
           </div>
         </article>
       </div>
@@ -89,15 +170,37 @@
       <div class="footer-top">
         <div>
           <p class="logo-footer">PARAVION</p>
-          <p>The world, explained in 60 seconds.</p>
-        </div>
-        <div class="footer-links">
-          <a href="https://www.youtube.com/@PARAVION_X" target="_blank">YouTube</a>
-          <a href="https://x.com/PARAVION_X" target="_blank">X</a>
+          <p>X · The world in 60 seconds &nbsp;|&nbsp; MED · Medical education</p>
         </div>
       </div>
-      <p class="footer-note">Every fact checked against 2+ sources. Sources listed in every video and article.</p>
+      <p class="footer-note">Every fact checked against 2+ sources.</p>
     </div>
   </footer>
+
+  <script>
+    // Major tabs
+    document.querySelectorAll('.major-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.major-tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Category filters (works for both tabs)
+    document.querySelectorAll('.category-tabs').forEach(tabs => {
+      tabs.addEventListener('click', e => {
+        if (!e.target.classList.contains('category-tab')) return;
+        const cat = e.target.dataset.cat;
+        const parent = e.target.closest('.tab-content');
+        parent.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+        e.target.classList.add('active');
+        parent.querySelectorAll('.card').forEach(card => {
+          card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+        });
+      });
+    });
+  </script>
 </body>
 </html>
