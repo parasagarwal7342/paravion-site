@@ -28,29 +28,34 @@
       <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="500 Science Papers Used Random Numbers as Data?" frameborder="0" allowfullscreen></iframe>
     </div>
 
-    <p>A tool called Blacklight scanned the data behind more than one million scientific papers. In roughly 500 of them, numbers presented as measured experimental results matched the output of common random-number generators digit for digit.</p>
+    <p>On 10 December 2026, research-integrity startup Blacklight published findings from a scan of the source data behind more than 1 million scientific papers. In 500 of them, numbers presented as measured experimental results matched the output of common random-number generators digit for digit.</p>
 
     <h2 style="margin:32px 0 12px; font-size:1.5rem;">How the Scan Worked</h2>
-    <p>Blacklight examined the underlying data tables and figures in published papers. It compared those numbers against known sequences produced by popular programming libraries such as NumPy in Python and MATLAB’s default random-number generator. When a match extends to many decimal places, the probability of it occurring by pure coincidence falls close to zero.</p>
-    <p>The tool focused on data that authors presented as coming from real experiments or observations. Matching random sequences at high precision is treated as a strong signal that the numbers did not come from measurement.</p>
+    <p>Blacklight compared deposited data tables and figures against known sequences from popular libraries (NumPy in Python, MATLAB’s default generator, and others). Matches that extend to many decimal places have a near-zero chance of occurring by coincidence. The group filtered out legitimate uses such as declared simulations, plotting jitter, and proteomics imputation.</p>
 
     <h2 style="margin:32px 0 12px; font-size:1.5rem;">The Seed 42 Example</h2>
-    <p>One 2026 sports-science paper reported oxygen uptake values for 15 runners. Every number matched Python’s NumPy library with the seed set to 42, out to 14 decimal places. Data-integrity researchers treat a match at that level of precision as effectively impossible by chance.</p>
-    <p>A separate case involved a 2021 Nature paper. Seventy-eight angles used in one chart lined up with MATLAB’s default random-number sequence. Both examples are among the clearest matches identified in the scan.</p>
+    <p>One 2026 PLOS One sports-science paper (DOI 10.1371/journal.pone.0344573) reported oxygen uptake for 15 athletes in a 3000 m time trial. The values match the formula <code>3.58 + 0.25 * np.random.randn(15)</code> with NumPy seed 42, out to 14 decimal places. Blacklight estimates the odds of such a match by chance at roughly 1 in 10<sup>200</sup>.</p>
+    <p>A 2021 Nature paper had 78 angles in one chart that matched MATLAB’s default random sequence. A 2026 Nature paper involving Nobel laureate David Baker’s lab also contained matching values; the lab has acknowledged the issue and issued updates.</p>
+
+    <h2 style="margin:32px 0 12px; font-size:1.5rem;">Where the Papers Appeared</h2>
+    <ul>
+      <li>Nature Communications: 168 papers (33.6% of the 500)</li>
+      <li>PLOS One: 47</li>
+      <li>Nature: 20</li>
+      <li>PeerJ: 19</li>
+      <li>Communications Biology: 14</li>
+    </ul>
+    <p>The list spans more than 130 journals. A second independent screen by the Metascience Observatory found 380 papers, with 147 overlapping Blacklight’s list.</p>
 
     <h2 style="margin:32px 0 12px; font-size:1.5rem;">What a Match Actually Proves</h2>
-    <p>A perfect match shows that the numbers originated from a random-number generator rather than from real measurements. It does not automatically prove that the authors intended to fabricate data. Some cases may involve coding mistakes, accidental reuse of example data, or other errors. In most of the 500 papers, the authors’ intent remains unproven.</p>
-    <p>Still, the presence of these patterns raises questions about data quality checks before publication. Journals are now discussing whether automated scans for known random sequences should become part of the review process.</p>
-
-    <h2 style="margin:32px 0 12px; font-size:1.5rem;">Why This Matters</h2>
-    <p>Scientific papers influence funding, policy, and further research. When numbers that are labeled as measured data turn out to match random generators, it undermines trust in the results. The 500 cases identified by Blacklight represent a small fraction of the total papers scanned, but the precision of the matches makes them hard to dismiss as coincidence.</p>
+    <p>A perfect match shows the numbers originated from a random-number generator rather than from real measurements. It does not automatically prove the authors intended to fabricate data. Some cases may involve coding mistakes or accidental reuse of placeholder data. Intent remains unproven in most of the 500 papers. Blacklight notes the rate of such matches has roughly doubled in the past year and estimates the true figure may exceed 1% of empirical papers with deposited data.</p>
 
     <h2 style="margin:32px 0 12px; font-size:1.5rem;">Verdict</h2>
-    <p><strong>Fact.</strong> The matches are real and statistically almost impossible by accident. The findings have prompted discussion about stronger data-integrity checks in academic publishing.</p>
+    <p><strong>Fact.</strong> The matches are real and statistically almost impossible by accident. The findings have prompted discussion about automated data-integrity checks in academic publishing.</p>
 
     <h2 style="margin:32px 0 12px; font-size:1.5rem;">Sources</h2>
     <ul>
-      <li>Blacklight analysis (10 Dec 2026)</li>
+      <li>Blacklight report (10 Dec 2026)</li>
       <li>Metascience Observatory / Dan Elton (10 Dec 2026)</li>
       <li>Zenodo record 17702665</li>
     </ul>
