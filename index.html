@@ -3,248 +3,202 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PARAVION — X & MED</title>
-  <meta name="description" content="PARAVION X: The world explained in 60 seconds. PARAVION MED: Medical education for MBBS students.">
-  <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>PARAVION — The world, explained in 60 seconds</title>
+  <meta name="description" content="PARAVION X & MED. Every fact checked.">
   <style>
-    .major-tabs {
-      display: flex;
-      gap: 8px;
-      margin: 40px 0 24px;
-      border-bottom: 1px solid var(--border);
-    }
-    .major-tab {
-      padding: 12px 28px;
-      font-weight: 600;
-      cursor: pointer;
-      border: none;
-      background: none;
-      font-size: 1.05rem;
-      color: var(--muted);
-      border-bottom: 3px solid transparent;
-    }
-    .major-tab.active {
-      color: var(--text);
-      border-bottom-color: var(--text);
-    }
-    .tab-content { display: none; }
-    .tab-content.active { display: block; }
-    .category-tabs {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 24px;
-    }
-    .category-tab {
-      padding: 6px 16px;
-      border-radius: 20px;
-      border: 1px solid var(--border);
-      background: white;
-      cursor: pointer;
-      font-size: 0.9rem;
-    }
-    .category-tab.active {
-      background: var(--text);
-      color: white;
-      border-color: var(--text);
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #0A0C10; color: #fff; font-family: 'Inter', system-ui, sans-serif; overflow-x: hidden; }
+    #canvas-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; }
+    .content { position: relative; z-index: 2; pointer-events: none; }
+    .section { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 24px; }
+    .section h1 { font-size: clamp(3rem, 8vw, 6rem); font-weight: 800; letter-spacing: -2px; }
+    .section h2 { font-size: clamp(1.8rem, 5vw, 3.2rem); font-weight: 700; margin-bottom: 16px; }
+    .section p { font-size: clamp(1rem, 2.5vw, 1.25rem); color: #a0aec0; max-width: 640px; line-height: 1.6; }
+    .accent { color: #00E5FF; }
+    .teal { color: #00D4AA; }
+    .cta { pointer-events: auto; margin-top: 32px; }
+    .cta a { display: inline-block; padding: 16px 32px; background: #00E5FF; color: #0A0C10; text-decoration: none; font-weight: 700; border-radius: 12px; margin: 0 8px; }
+    .cta a.secondary { background: transparent; border: 2px solid #00D4AA; color: #00D4AA; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 10; padding: 24px 32px; display: flex; justify-content: space-between; align-items: center; pointer-events: auto; }
+    nav .logo { font-weight: 800; font-size: 1.3rem; letter-spacing: -0.5px; }
+    nav a { color: #fff; text-decoration: none; margin-left: 24px; font-size: 0.95rem; opacity: 0.8; }
+    nav a:hover { opacity: 1; }
   </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header class="header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">PARAVION</a>
-      <nav>
-        <a href="https://www.youtube.com/@PARAVION_X" target="_blank">YouTube X</a>
-        <a href="https://www.youtube.com/@PARAVION_MED" target="_blank">YouTube MED</a>
-        <a href="https://x.com/PARAVION_X" target="_blank">X</a>
-      </nav>
+  <nav>
+    <div class="logo">PARAVION</div>
+    <div>
+      <a href="https://www.youtube.com/@PARAVION_X" target="_blank">X</a>
+      <a href="https://www.youtube.com/@PARAVION_MED" target="_blank">MED</a>
     </div>
-  </header>
+  </nav>
 
-  <section class="hero">
-    <div class="container">
-      <p class="eyebrow">INDEPENDENT · FACT-CHECKED</p>
-      <h1>PARAVION</h1>
-      <p class="hero-sub">Two channels. One standard: every fact checked.</p>
-    </div>
-  </section>
+  <div id="canvas-container"></div>
 
-  <main class="container">
-    <div class="major-tabs">
-      <button class="major-tab active" data-tab="trending">Trending</button>
-      <button class="major-tab" data-tab="x">PARAVION X</button>
-      <button class="major-tab" data-tab="med">PARAVION MED</button>
-    </div>
-
-    <!-- TRENDING (Today) -->
-    <div id="trending" class="tab-content active">
-      <div class="section-header">
-        <h2>Trending Today</h2>
-        <span class="section-label">PARAVION X · Dec 18, 2026</span>
+  <div class="content">
+    <section class="section" id="s1">
+      <div>
+        <h1>PARAVION</h1>
+        <p>Every fact checked.</p>
       </div>
-      <div class="featured-grid">
-        <article class="card featured">
-          <div class="video-embed">
-            <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="500 Science Papers" frameborder="0" allowfullscreen></iframe>
-          </div>
-          <div class="card-body">
-            <div class="meta-row">
-              <span class="tag">Fake or Fact · X</span>
-              <span class="time">Trending</span>
-            </div>
-            <h3>500 Science Papers Used Random Numbers as Data?</h3>
-            <p>Blacklight scanned over 1 million papers and found 500 where “measured” numbers match random-number generators digit-for-digit. One chart was pure NumPy seed 42.</p>
-            <a href="article-seed42.html" class="read-more">Read full article →</a>
-          </div>
-        </article>
-        <div class="side-list">
-          <article class="card compact">
-            <div class="card-body">
-              <span class="tag">Tech · X</span>
-              <h3>Changi Airport Hacked: 1.7M Passengers</h3>
-              <p>Passport data of ~1.7 million passengers confirmed stolen.</p>
-              <a href="article-changi.html" class="read-more">Read →</a>
-            </div>
-          </article>
-          <article class="card compact">
-            <div class="card-body">
-              <span class="tag">Business · X</span>
-              <h3>Nvidia +31.5% in One Day</h3>
-              <p>Added ~$950 billion — largest one-day market-value gain ever.</p>
-              <a href="article-nvidia.html" class="read-more">Read →</a>
-            </div>
-          </article>
+    </section>
+
+    <section class="section" id="s2">
+      <div>
+        <h2>The world, explained in <span class="accent">60 seconds</span>.</h2>
+        <p>News. Tech. Science. India. One Short. Every day. Sources listed. No clickbait.</p>
+      </div>
+    </section>
+
+    <section class="section" id="s3">
+      <div>
+        <h2>500 science papers used random numbers as data.</h2>
+        <p>We found the seed. We showed the chart. We listed the sources.</p>
+      </div>
+    </section>
+
+    <section class="section" id="s4">
+      <div>
+        <h2>Two channels. <span class="teal">One standard</span>.</h2>
+        <p>PARAVION X — the world in 60 seconds.<br>PARAVION MED — long-form for MBBS students.</p>
+      </div>
+    </section>
+
+    <section class="section" id="s5">
+      <div>
+        <h2>Read the full version.</h2>
+        <p>Every Short has a detailed article. Numbers, methodology, what is confirmed and what is still open.</p>
+        <div class="cta">
+          <a href="https://parasagarwal7342.github.io/paravion-site/">View Articles</a>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- PARAVION X -->
-    <div id="x" class="tab-content">
-      <div class="category-tabs">
-        <button class="category-tab active" data-cat="all">All</button>
-        <button class="category-tab" data-cat="fact">Fake or Fact</button>
-        <button class="category-tab" data-cat="tech">Tech</button>
-        <button class="category-tab" data-cat="gaming">Gaming</button>
-        <button class="category-tab" data-cat="business">Business</button>
+    <section class="section" id="s6">
+      <div>
+        <h2>Accuracy is not optional.</h2>
+        <p>Facts only from primary sources. Nothing invented. Nothing exaggerated.</p>
       </div>
+    </section>
 
-      <div class="featured-grid" id="x-grid">
-        <article class="card featured" data-cat="fact">
-          <div class="video-embed">
-            <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="500 Science Papers" frameborder="0" allowfullscreen></iframe>
-          </div>
-          <div class="card-body">
-            <div class="meta-row">
-              <span class="tag">Fake or Fact</span>
-              <span class="time">Dec 13, 2026</span>
-            </div>
-            <h3>500 Science Papers Used Random Numbers as Data?</h3>
-            <p>Blacklight found 500 papers where measured data matched random generators. Seed 42 explained.</p>
-            <a href="article-seed42.html" class="read-more">Read full article →</a>
-          </div>
-        </article>
-
-        <article class="card compact" data-cat="tech">
-          <div class="card-body">
-            <span class="tag">Tech</span>
-            <h3>Changi Airport Hacked: 1.7M Passengers</h3>
-            <p>Passport data of ~1.7 million passengers stolen. What was confirmed and what wasn’t.</p>
-            <a href="article-changi.html" class="read-more">Read →</a>
-          </div>
-        </article>
-
-        <article class="card compact" data-cat="gaming">
-          <div class="card-body">
-            <span class="tag">Gaming</span>
-            <h3>GTA 6 Wins 8 of 9 at Game Awards</h3>
-            <p>Won GOTY and 7 more. Only missed Best Art Direction.</p>
-            <a href="article-gta6.html" class="read-more">Read →</a>
-          </div>
-        </article>
-
-        <article class="card compact" data-cat="business">
-          <div class="card-body">
-            <span class="tag">Business</span>
-            <h3>Nvidia +31.5% in One Day</h3>
-            <p>Added ~$950 billion — largest one-day market-value gain ever.</p>
-            <a href="article-nvidia.html" class="read-more">Read →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <!-- PARAVION MED -->
-    <div id="med" class="tab-content">
-      <div class="category-tabs">
-        <button class="category-tab active" data-cat="all">All</button>
-        <button class="category-tab" data-cat="neet">NEET / NExT</button>
-        <button class="category-tab" data-cat="mbbs">MBBS Life</button>
-        <button class="category-tab" data-cat="usmle">USMLE / Abroad</button>
-        <button class="category-tab" data-cat="careers">Careers</button>
-      </div>
-
-      <div class="featured-grid" id="med-grid">
-        <article class="card featured" data-cat="neet">
-          <div class="card-body">
-            <div class="meta-row">
-              <span class="tag">NEET / NExT</span>
-              <span class="time">Coming soon</span>
-            </div>
-            <h3>PARAVION MED is launching</h3>
-            <p>Long-form videos for MBBS students: NEET UG/PG, NExT, internship, USMLE, PLAB, study methods, and careers. Articles will appear here as videos are published.</p>
-            <a href="https://www.youtube.com/@PARAVION_MED" class="read-more" target="_blank">Subscribe on YouTube →</a>
-          </div>
-        </article>
-
-        <article class="card compact" data-cat="mbbs">
-          <div class="card-body">
-            <span class="tag">MBBS Life</span>
-            <h3>More content coming</h3>
-            <p>Series on internship, PG branches, burnout, and research are in production.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <div>
-          <p class="logo-footer">PARAVION</p>
-          <p>X · The world in 60 seconds &nbsp;|&nbsp; MED · Medical education</p>
+    <section class="section" id="s7">
+      <div>
+        <h2>Subscribe.</h2>
+        <p>Understand the world. Prepare for the exam. One standard.</p>
+        <div class="cta">
+          <a href="https://www.youtube.com/@PARAVION_X" target="_blank">YouTube X</a>
+          <a href="https://www.youtube.com/@PARAVION_MED" target="_blank" class="secondary">YouTube MED</a>
         </div>
       </div>
-      <p class="footer-note">Every fact checked against 2+ sources.</p>
-    </div>
-  </footer>
+    </section>
+  </div>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script>
-    // Major tabs
-    document.querySelectorAll('.major-tab').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.major-tab').forEach(b => b.classList.remove('active'));
-        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
-        btn.classList.add('active');
-        document.getElementById(btn.dataset.tab).classList.add('active');
-      });
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0x0A0C10, 10, 40);
+
+    const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 100);
+    camera.position.set(0, 0, 12);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+    renderer.setClearColor(0x0A0C10, 1);
+    container.appendChild(renderer.domElement);
+
+    const ambient = new THREE.AmbientLight(0xffffff, 0.4);
+    scene.add(ambient);
+    const point = new THREE.PointLight(0x00E5FF, 1.2, 30);
+    point.position.set(5, 5, 5);
+    scene.add(point);
+    const point2 = new THREE.PointLight(0x00D4AA, 0.8, 25);
+    point2.position.set(-5, -3, 4);
+    scene.add(point2);
+
+    const sphereGeo = new THREE.IcosahedronGeometry(2.2, 1);
+    const sphereMat = new THREE.MeshStandardMaterial({ 
+      color: 0x00E5FF, 
+      wireframe: true, 
+      transparent: true, 
+      opacity: 0.7 
+    });
+    const sphere = new THREE.Mesh(sphereGeo, sphereMat);
+    scene.add(sphere);
+
+    const particleCount = 800;
+    const particlesGeo = new THREE.BufferGeometry();
+    const positions = new Float32Array(particleCount * 3);
+    for (let i = 0; i < particleCount * 3; i++) {
+      positions[i] = (Math.random() - 0.5) * 30;
+    }
+    particlesGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+    const particlesMat = new THREE.PointsMaterial({ 
+      color: 0xffffff, 
+      size: 0.04, 
+      transparent: true, 
+      opacity: 0.5 
+    });
+    const particles = new THREE.Points(particlesGeo, particlesMat);
+    scene.add(particles);
+
+    const torusGeo = new THREE.TorusGeometry(3, 0.4, 16, 64);
+    const torusMat = new THREE.MeshStandardMaterial({ 
+      color: 0x00D4AA, 
+      wireframe: true, 
+      transparent: true, 
+      opacity: 0.6 
+    });
+    const torus = new THREE.Mesh(torusGeo, torusMat);
+    torus.position.z = -8;
+    torus.visible = false;
+    scene.add(torus);
+
+    let scrollY = 0;
+    window.addEventListener('scroll', () => {
+      scrollY = window.scrollY;
     });
 
-    // Category filters (works for both tabs)
-    document.querySelectorAll('.category-tabs').forEach(tabs => {
-      tabs.addEventListener('click', e => {
-        if (!e.target.classList.contains('category-tab')) return;
-        const cat = e.target.dataset.cat;
-        const parent = e.target.closest('.tab-content');
-        parent.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
-        e.target.classList.add('active');
-        parent.querySelectorAll('.card').forEach(card => {
-          card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
-        });
-      });
+    function animate() {
+      requestAnimationFrame(animate);
+
+      const scrollPercent = scrollY / (document.body.scrollHeight - window.innerHeight);
+
+      camera.position.z = 12 - scrollPercent * 18;
+      camera.position.y = Math.sin(scrollPercent * Math.PI) * 2;
+      camera.lookAt(0, 0, 0);
+
+      sphere.rotation.y += 0.003;
+      sphere.rotation.x = scrollPercent * 1.5;
+      sphere.scale.setScalar(1 + Math.sin(scrollPercent * Math.PI) * 0.3);
+
+      particles.rotation.y = scrollPercent * 0.5;
+
+      if (scrollPercent > 0.45) {
+        torus.visible = true;
+        torus.rotation.x = scrollPercent * 2;
+        torus.rotation.y = scrollPercent * 1.5;
+        torus.position.z = -8 + (scrollPercent - 0.45) * 10;
+      } else {
+        torus.visible = false;
+      }
+
+      sphereMat.opacity = Math.max(0.1, 0.7 - scrollPercent * 0.8);
+
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
     });
+
+    document.body.style.height = '700vh';
   </script>
 </body>
 </html>
