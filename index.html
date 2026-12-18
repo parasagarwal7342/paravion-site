@@ -11,7 +11,7 @@
 </head>
 <body>
   <header class="header">
-    <div class="container">
+    <div class="container header-inner">
       <a href="index.html" class="logo">PARAVION</a>
       <nav>
         <a href="#articles">Articles</a>
@@ -23,81 +23,80 @@
 
   <section class="hero">
     <div class="container">
-      <span class="badge">Daily · Fact-checked</span>
+      <p class="eyebrow">INDEPENDENT · FACT-CHECKED</p>
       <h1>The world,<br>explained in 60 seconds.</h1>
-      <p>Short videos + clear articles. Every fact checked against 2+ sources. No clickbait.</p>
+      <p class="hero-sub">Short videos + clear articles. Every fact checked against 2+ sources. No clickbait.</p>
       <div class="hero-actions">
         <a href="https://www.youtube.com/@PARAVION_X?sub_confirmation=1" class="btn" target="_blank">Subscribe on YouTube</a>
-        <a href="#articles" class="btn-secondary">Read Latest</a>
+        <a href="#articles" class="btn-outline">Read Latest</a>
       </div>
     </div>
   </section>
 
   <main class="container" id="articles">
-    <h2>Latest Articles</h2>
-    <div class="articles-grid">
-      <article class="card">
+    <div class="section-header">
+      <h2>Latest</h2>
+      <span class="section-label">From the Shorts</span>
+    </div>
+
+    <div class="featured-grid">
+      <article class="card featured">
         <div class="video-embed">
           <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="500 Science Papers Used Random Numbers as Data?" frameborder="0" allowfullscreen></iframe>
         </div>
         <div class="card-body">
-          <span class="tag">Fake or Fact</span>
+          <div class="meta-row">
+            <span class="tag">Fake or Fact</span>
+            <span class="time">Dec 13, 2026</span>
+          </div>
           <h3>500 Science Papers Used Random Numbers as Data?</h3>
-          <p class="meta">Dec 13, 2026</p>
           <p>Blacklight scanned 1M+ papers and found 500 where “measured” numbers match random-number generators digit-for-digit. One chart was pure NumPy seed 42.</p>
           <a href="article-seed42.html" class="read-more">Read full article →</a>
         </div>
       </article>
 
-      <article class="card">
-        <div class="video-embed">
-          <iframe src="https://www.youtube.com/embed/PAUe8Xs08iw" title="Changi Airport Hacked" frameborder="0" allowfullscreen></iframe>
-        </div>
-        <div class="card-body">
-          <span class="tag">Tech</span>
-          <h3>Changi Airport Hacked: What Did Hackers Steal?</h3>
-          <p class="meta">Recent Short</p>
-          <p>Singapore’s Changi Airport faced a cyber attack. What data was actually accessed and what remains confirmed so far.</p>
-          <a href="article-changi.html" class="read-more">Read full article →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="video-embed">
-          <iframe src="https://www.youtube.com/embed/tgOWfNHr-YE" title="GTA 6 Game of the Year" frameborder="0" allowfullscreen></iframe>
-        </div>
-        <div class="card-body">
-          <span class="tag">Gaming</span>
-          <h3>GTA 6 Wins Game of the Year: Did It Sweep?</h3>
-          <p class="meta">Game Awards 2026</p>
-          <p>What GTA 6 actually won at the Game Awards, what it missed, and why the numbers matter.</p>
-          <a href="article-gta6.html" class="read-more">Read full article →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="video-embed">
-          <iframe src="https://www.youtube.com/embed/7i6ZI7hGusg" title="Nvidia +31%" frameborder="0" allowfullscreen></iframe>
-        </div>
-        <div class="card-body">
-          <span class="tag">Business</span>
-          <h3>Nvidia +31% in ONE Day: ~$1 Trillion Added</h3>
-          <p class="meta">Markets</p>
-          <p>What drove Nvidia’s massive single-day jump and how much market value was actually added.</p>
-          <a href="article-nvidia.html" class="read-more">Read full article →</a>
-        </div>
-      </article>
+      <div class="side-list">
+        <article class="card compact">
+          <div class="card-body">
+            <span class="tag">Tech</span>
+            <h3>Changi Airport Hacked: What Did Hackers Steal?</h3>
+            <p>Singapore’s Changi Airport faced a cyber attack. What data was actually accessed and what remains confirmed so far.</p>
+            <a href="article-changi.html" class="read-more">Read →</a>
+          </div>
+        </article>
+        <article class="card compact">
+          <div class="card-body">
+            <span class="tag">Gaming</span>
+            <h3>GTA 6 Wins Game of the Year: Did It Sweep?</h3>
+            <p>What GTA 6 actually won at the Game Awards, what it missed, and why the numbers matter.</p>
+            <a href="article-gta6.html" class="read-more">Read →</a>
+          </div>
+        </article>
+        <article class="card compact">
+          <div class="card-body">
+            <span class="tag">Business</span>
+            <h3>Nvidia +31% in ONE Day: ~$1 Trillion Added</h3>
+            <p>What drove Nvidia’s massive single-day jump and how much market value was actually added.</p>
+            <a href="article-nvidia.html" class="read-more">Read →</a>
+          </div>
+        </article>
+      </div>
     </div>
   </main>
 
   <footer class="footer">
     <div class="container">
-      <p class="logo-footer">PARAVION</p>
-      <p>The world, explained in 60 seconds. · Every fact checked.</p>
-      <div class="footer-links">
-        <a href="https://www.youtube.com/@PARAVION_X" target="_blank">YouTube</a>
-        <a href="https://x.com/PARAVION_X" target="_blank">X</a>
+      <div class="footer-top">
+        <div>
+          <p class="logo-footer">PARAVION</p>
+          <p>The world, explained in 60 seconds.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://www.youtube.com/@PARAVION_X" target="_blank">YouTube</a>
+          <a href="https://x.com/PARAVION_X" target="_blank">X</a>
+        </div>
       </div>
+      <p class="footer-note">Every fact checked against 2+ sources. Sources listed in every video and article.</p>
     </div>
   </footer>
 </body>
