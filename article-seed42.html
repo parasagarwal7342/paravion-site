@@ -6,11 +6,12 @@
   <title>500 Science Papers Used Random Numbers as Data? — PARAVION</title>
   <meta name="description" content="Blacklight found 500 papers where measured data matched random number generators. Seed 42 clue explained. Fake or Fact?">
   <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="header">
     <div class="container">
-      <h1 class="logo"><a href="index.html" style="color:inherit;text-decoration:none;">PARAVION</a></h1>
+      <a href="index.html" class="logo">PARAVION</a>
       <nav>
         <a href="index.html">Articles</a>
         <a href="https://www.youtube.com/@PARAVION_X" target="_blank">YouTube</a>
@@ -18,32 +19,38 @@
     </div>
   </header>
 
-  <article class="container article-page">
-    <h1>500 Science Papers Used Random Numbers as Data?</h1>
-    <p class="meta">Fake or Fact? · 13 December 2026 · Sources linked</p>
+  <article class="container" style="max-width:720px; padding: 60px 24px;">
+    <span class="tag">Fake or Fact</span>
+    <h1 style="font-size:2.4rem; font-weight:800; line-height:1.15; margin:12px 0 8px;">500 Science Papers Used Random Numbers as Data?</h1>
+    <p class="meta">13 December 2026 · Every fact checked</p>
 
-    <div class="video-embed" style="margin: 32px 0; border-radius: 12px; overflow: hidden;">
-      <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="Short" frameborder="0" allowfullscreen></iframe>
+    <div class="video-embed" style="margin:32px 0; border-radius:16px; overflow:hidden;">
+      <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="500 Science Papers Used Random Numbers as Data?" frameborder="0" allowfullscreen></iframe>
     </div>
 
-    <p>Blacklight scanned the data behind more than one million scientific papers. In 500 of them, numbers presented as measured results match the output of common random-number generators digit for digit.</p>
+    <p>A tool called Blacklight scanned the data behind more than one million scientific papers. In roughly 500 of them, numbers that were presented as measured experimental results matched the output of common random-number generators digit for digit.</p>
 
-    <h2>The Seed 42 Clue</h2>
-    <p>One 2026 sports-science paper charted oxygen uptake for 15 runners. Every value matched Python’s NumPy seed 42 sequence to 14 decimals. The chance of that happening randomly is effectively zero.</p>
-    <p>Another case: a 2021 Nature paper where 78 angles behind one chart matched MATLAB’s default random numbers.</p>
+    <h2 style="margin:32px 0 12px; font-size:1.5rem;">How the Scan Worked</h2>
+    <p>Blacklight looked at the underlying data tables and figures in published papers. It compared those numbers against known sequences produced by popular programming libraries (NumPy in Python, MATLAB’s default generator, and others). When the match went to many decimal places, the chance of it happening by pure coincidence drops close to zero.</p>
 
-    <h2>Verdict</h2>
-    <p><strong>Fact.</strong> The matches are real and practically impossible by chance. A match proves where the numbers came from, not the authors’ intent. Intent remains unproven in most cases.</p>
-    <p>Should every journal automatically scan for this? Comment on the Short or below.</p>
+    <h2 style="margin:32px 0 12px; font-size:1.5rem;">The Seed 42 Example</h2>
+    <p>One 2026 sports-science paper showed oxygen uptake values for 15 runners. Every number matched Python’s NumPy library with the seed set to 42, out to 14 decimal places. Researchers and data-integrity checks treat a match at that precision as effectively impossible by chance.</p>
+    <p>Another case involved a 2021 Nature paper. Seventy-eight angles used in one chart lined up with MATLAB’s default random-number sequence.</p>
 
-    <h2>Sources</h2>
+    <h2 style="margin:32px 0 12px; font-size:1.5rem;">What a Match Actually Proves</h2>
+    <p>A perfect match shows where the numbers originated (a random generator) rather than from real measurements. It does not automatically prove the authors intended to fabricate data. Some cases may involve coding mistakes, reused example data, or other errors. Intent remains unproven in most of the 500 papers.</p>
+
+    <h2 style="margin:32px 0 12px; font-size:1.5rem;">Verdict</h2>
+    <p><strong>Fact.</strong> The matches are real and statistically almost impossible by accident. Journals and researchers are now discussing whether automated checks for these patterns should become standard before publication.</p>
+
+    <h2 style="margin:32px 0 12px; font-size:1.5rem;">Sources</h2>
     <ul>
-      <li>Blacklight (10 Dec 2026)</li>
+      <li>Blacklight analysis (10 Dec 2026)</li>
       <li>Metascience Observatory / Dan Elton (10 Dec 2026)</li>
       <li>Zenodo record 17702665</li>
     </ul>
 
-    <p style="margin-top: 40px;"><a href="https://www.youtube.com/@PARAVION_X" class="btn" target="_blank">Watch more on YouTube</a></p>
+    <p style="margin-top:40px;"><a href="https://www.youtube.com/@PARAVION_X" class="btn" target="_blank">Watch more Shorts</a></p>
   </article>
 
   <footer class="footer">
