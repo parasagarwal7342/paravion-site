@@ -73,12 +73,55 @@
 
   <main class="container">
     <div class="major-tabs">
-      <button class="major-tab active" data-tab="x">PARAVION X</button>
+      <button class="major-tab active" data-tab="trending">Trending</button>
+      <button class="major-tab" data-tab="x">PARAVION X</button>
       <button class="major-tab" data-tab="med">PARAVION MED</button>
     </div>
 
+    <!-- TRENDING (Today) -->
+    <div id="trending" class="tab-content active">
+      <div class="section-header">
+        <h2>Trending Today</h2>
+        <span class="section-label">PARAVION X · Dec 18, 2026</span>
+      </div>
+      <div class="featured-grid">
+        <article class="card featured">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/FcoSG5bLkCI" title="500 Science Papers" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">
+              <span class="tag">Fake or Fact · X</span>
+              <span class="time">Trending</span>
+            </div>
+            <h3>500 Science Papers Used Random Numbers as Data?</h3>
+            <p>Blacklight scanned over 1 million papers and found 500 where “measured” numbers match random-number generators digit-for-digit. One chart was pure NumPy seed 42.</p>
+            <a href="article-seed42.html" class="read-more">Read full article →</a>
+          </div>
+        </article>
+        <div class="side-list">
+          <article class="card compact">
+            <div class="card-body">
+              <span class="tag">Tech · X</span>
+              <h3>Changi Airport Hacked: 1.7M Passengers</h3>
+              <p>Passport data of ~1.7 million passengers confirmed stolen.</p>
+              <a href="article-changi.html" class="read-more">Read →</a>
+            </div>
+          </article>
+          <article class="card compact">
+            <div class="card-body">
+              <span class="tag">Business · X</span>
+              <h3>Nvidia +31.5% in One Day</h3>
+              <p>Added ~$950 billion — largest one-day market-value gain ever.</p>
+              <a href="article-nvidia.html" class="read-more">Read →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
     <!-- PARAVION X -->
-    <div id="x" class="tab-content active">
+    <div id="x" class="tab-content">
       <div class="category-tabs">
         <button class="category-tab active" data-cat="all">All</button>
         <button class="category-tab" data-cat="fact">Fake or Fact</button>
